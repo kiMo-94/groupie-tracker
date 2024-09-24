@@ -1215,8 +1215,13 @@ input {
 
 .grid {
     position: relative;
-
+    & a {
+        min-width: 14.2rem;
+        max-width: 14.2rem;
+    }
     & .content {
+
+
         &:hover {
             background-attachment: fixed;
             background-image: radial-gradient(
