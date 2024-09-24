@@ -1213,12 +1213,16 @@ input {
     align-self: start;
 }
 
+#home-artists .grid a, #home-albums .grid a {
+    min-width: 14.2rem;
+    max-width: 14.6rem;
+    & .content-text {
+        width: 100%;
+    }
+}
 .grid {
     position: relative;
-    & a {
-        min-width: 14.2rem;
-        max-width: 14.2rem;
-    }
+
     & .content {
 
 
