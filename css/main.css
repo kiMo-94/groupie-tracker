@@ -2076,7 +2076,6 @@ input:checked + .slider-button:before {
     &:active {
         background-color: var(--white-2);
     }
-
 }
 
 .slider-button.round {

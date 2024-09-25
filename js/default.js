@@ -487,12 +487,14 @@ function updateDoubleSliderBackground(slider1, slider2) {
     var(--green-0) ${percentageRight}%, 
     var(--white-4) ${percentageRight}%)`;
 
-    const filterBar = `linear-gradient(to right, var(--white-4) ${percentageLeft}%, var(--green-0) ${percentageLeft}%, var(--green-0) ${percentageRight}%, var(--white-4) ${percentageRight}%)`;
+    const filterBar = `linear-gradient(to right, var(--white-4) ${percentageLeft}%, 
+                                                        var(--green-0) ${percentageLeft}%, 
+                                                        var(--green-0) ${percentageRight}%, 
+                                                        var(--white-4) ${percentageRight}%)`;
     document.documentElement.style.setProperty("--filter-bar", filterBar);
-
-
-
 }
+
+
 
 (function() {
     function addSeparator(nStr) {
