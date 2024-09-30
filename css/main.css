@@ -482,7 +482,7 @@ a {
         padding-left: 1.6rem;
         padding-right:  1.6rem;
     }
-    @media (max-width:500px){
+    @media (max-width:550px){
         padding-left: 0.8rem;
         padding-right:  0.8rem;
     }
@@ -955,13 +955,11 @@ a {
 }
 
 .col40-60 {
-
     grid-template-columns: 2fr 3fr;
     grid-template-areas: "a b";
     /*min-height: 40rem;*/
     @media (max-width:800px) {
         grid-template-columns: 100%;
-        /*grid-template-rows: auto 30rem;*/
         width: 100%;
         min-height: unset;
         grid-template-areas:
@@ -1213,7 +1211,7 @@ input {
     align-self: start;
 }
 
-#home-artists .grid a, #home-albums .grid a {
+#home-artists .grid a, #home-albums .grid a, #album-other-albums .grid a {
     min-width: 14.2rem;
     max-width: 14.6rem;
     & .content-text {
@@ -1222,10 +1220,7 @@ input {
 }
 .grid {
     position: relative;
-
     & .content {
-
-
         &:hover {
             background-attachment: fixed;
             background-image: radial-gradient(
@@ -1235,7 +1230,6 @@ input {
             );
             background-color: var(--grey-2);
         }
-
         &::after {
             content: "";
             position: absolute;
@@ -1980,7 +1974,7 @@ button {
     width: 8rem;
     text-align: center;
     justify-content: center;
-
+    color: var(--white-2);
 
     @media (max-width: 800px) {
         width: 3.2rem;
@@ -2082,7 +2076,6 @@ input:checked + .slider-button:before {
     &:active {
         background-color: var(--white-2);
     }
-
 }
 
 .slider-button.round {

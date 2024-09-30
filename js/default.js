@@ -487,12 +487,14 @@ function updateDoubleSliderBackground(slider1, slider2) {
     var(--green-0) ${percentageRight}%, 
     var(--white-4) ${percentageRight}%)`;
 
-    const filterBar = `linear-gradient(to right, var(--white-4) ${percentageLeft}%, var(--green-0) ${percentageLeft}%, var(--green-0) ${percentageRight}%, var(--white-4) ${percentageRight}%)`;
+    const filterBar = `linear-gradient(to right, var(--white-4) ${percentageLeft}%, 
+                                                        var(--green-0) ${percentageLeft}%, 
+                                                        var(--green-0) ${percentageRight}%, 
+                                                        var(--white-4) ${percentageRight}%)`;
     document.documentElement.style.setProperty("--filter-bar", filterBar);
-
-
-
 }
+
+
 
 (function() {
     function addSeparator(nStr) {
@@ -522,8 +524,8 @@ function updateDoubleSliderBackground(slider1, slider2) {
             }
 
         } else {
-            var minText = minVal > 9 ? addSeparator(minVal) + '+' : minVal > 1 ? addSeparator(minVal) + ' ' : addSeparator(minVal) + ' ';
-            var maxText = maxVal > 9 ? addSeparator(maxVal) + '+' : maxVal > 1 ? addSeparator(maxVal) + ' ' : addSeparator(maxVal) + ' ';
+            var minText = minVal > 9 ? addSeparator(minVal) + '+ Members' : minVal > 1 ? addSeparator(minVal) + ' Members' : addSeparator(minVal) + ' Member';
+            var maxText = maxVal > 9 ? addSeparator(maxVal) + '+ Members' : maxVal > 1 ? addSeparator(maxVal) + ' Members' : addSeparator(maxVal) + ' Member';
             $(range_min).html(minText);
             $(range_max).html(maxText);
         }
